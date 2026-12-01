@@ -1,381 +1,148 @@
+<!-- HEADER BANNER -->
 <p align="center">
-  <img
-    src="https://www.gitskins.com/api/section/hero?username=Tatz21&theme=aurora&mode=dark"
-    width="100%"
-    alt="Debdip Mondal"
-  />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=180&section=header&text=Debdip%20Mondal&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20Flutter%20Developer%20%C2%B7%20Entrepreneur&descAlignY=60&descSize=16&descColor=8b949e" width="100%" />
 </p>
 
-<br>
+<!-- TYPING SUBTITLE -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+mobile+apps%2C+SaaS+platforms+%26+AI+tools.;Think+%E2%86%92+Build+%E2%86%92+Ship.;Always+shipping+something+new." alt="Typing SVG" />
+</p>
 
+<!-- SOCIAL PILLS -->
 <p align="center">
   <a href="https://github.com/Tatz21">
-    <img src="https://img.shields.io/badge/GitHub-Tatz21-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.instagram.com/shady.dmg">
-    <img src="https://img.shields.io/badge/Instagram-@shady.dmg-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-Tatz21-161B22?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/debdip-m-6b9837129">
-    <img src="https://img.shields.io/badge/LinkedIn-Debdip%20Mondal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-Debdip%20Mondal-161B22?style=for-the-badge&logo=linkedin&logoColor=58A6FF" />
+  </a>
+  <a href="https://www.instagram.com/shady.dmg">
+    <img src="https://img.shields.io/badge/Instagram-@shady.dmg-161B22?style=for-the-badge&logo=instagram&logoColor=E4405F" />
+  </a>
+  <a href="https://www.facebook.com/share/19efMeydw9/">
+    <img src="https://img.shields.io/badge/Facebook-Connect-161B22?style=for-the-badge&logo=facebook&logoColor=1877F2" />
   </a>
 </p>
 
 <br>
 
-<p align="center">
-  <img
-    src="https://www.gitskins.com/api/section/wordmark?username=Tatz21&theme=aurora&label=Debdip%20Mondal"
-    width="100%"
-    alt="Debdip Mondal"
-  />
-</p>
+### ⚡ What I Build
 
-<h2 align="center">
-  Full-Stack Developer · Flutter Developer · Entrepreneur
-</h2>
-
-<p align="center">
-  I build digital products, mobile apps, SaaS platforms & businesses.
-</p>
-
-<br>
-
----
-
-## ⚡ Technologies
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,dart,kotlin,react,nextjs,nodejs,express,flutter,firebase,mongodb,mysql,php,laravel,git,github,vercel&perline=9" />
-</p>
-
-<br>
-
----
-
-## 🚀 What I Build
-
-<table align="center">
-<tr>
-
-<td align="center" width="25%">
-
-<h2>📱</h2>
-
-<h3>APPS</h3>
-
-Flutter<br>
-Kotlin<br>
-Android<br>
-Firebase
-
-</td>
-
-<td align="center" width="25%">
-
-<h2>💻</h2>
-
-<h3>WEB</h3>
-
-React<br>
-Next.js<br>
-Node.js<br>
-APIs
-
-</td>
-
-<td align="center" width="25%">
-
-<h2>🤖</h2>
-
-<h3>AI</h3>
-
-AI Tools<br>
-Automation<br>
-AI SaaS<br>
-APIs
-
-</td>
-
-<td align="center" width="25%">
-
-<h2>🚀</h2>
-
-<h3>PRODUCTS</h3>
-
-SaaS<br>
-Business Tools<br>
-Platforms<br>
-Startups
-
-</td>
-
-</tr>
+<table>
+  <tr>
+    <td width="25%" valign="top">
+      <h4>📱 Mobile Apps</h4>
+      <sub>Cross-platform & native mobile experiences built for scale.</sub><br><br>
+      <code>Flutter</code> <code>Kotlin</code> <code>Android</code> <code>Firebase</code>
+    </td>
+    <td width="25%" valign="top">
+      <h4>💻 Full-Stack Web</h4>
+      <sub>Fast web apps, dashboards, and REST/GraphQL backends.</sub><br><br>
+      <code>React</code> <code>Next.js</code> <code>Node.js</code> <code>Express</code>
+    </td>
+    <td width="25%" valign="top">
+      <h4>🤖 AI & Automation</h4>
+      <sub>LLM-powered workflows, micro-SaaS, and smart integrations.</sub><br><br>
+      <code>AI Agents</code> <code>APIs</code> <code>Automation</code>
+    </td>
+    <td width="25%" valign="top">
+      <h4>🚀 Products</h4>
+      <sub>Zero-to-one commercial tools, marketplaces & platforms.</sub><br><br>
+      <code>SaaS</code> <code>B2B Tools</code> <code>Startups</code>
+    </td>
+  </tr>
 </table>
 
 <br>
 
----
+### 🛠️ Tech Stack
 
-## 🔥 Selected Projects
-
-<table align="center">
-<tr>
-
-<td width="50%" align="center">
-
-<h2>ESTATORA</h2>
-
-<p><b>Real Estate Management Platform</b></p>
-
-<p>
-Properties · Leads · Clients · Brokers
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,dart,kotlin,flutter,react,nextjs,nodejs,express,firebase,mongodb,mysql,php,laravel,git,github,vercel&perline=9" alt="Tech Stack" />
 </p>
 
-<a href="https://estatora.in">
-  <img src="https://img.shields.io/badge/EXPLORE%20ESTATORA-111111?style=for-the-badge" />
-</a>
+<br>
 
-</td>
+### 🔥 Featured Projects
 
-<td width="50%" align="center">
-
-<h2>MAACHWALA</h2>
-
-<p><b>Local Fish Delivery Platform</b></p>
-
-<p>
-Marketplace · Ordering · Delivery
-</p>
-
-</td>
-
-</tr>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏢 Estatora</h3>
+      <p><b>Real Estate Management & Broker Platform</b></p>
+      <p>End-to-end CRM for managing properties, buyer leads, site visits, and broker pipelines.</p>
+      <a href="https://estatora.in">
+        <img src="https://img.shields.io/badge/Live_Platform-estatora.in-1F6FEB?style=flat-square&logo=googlechrome&logoColor=white" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🐟 Maachwala</h3>
+      <p><b>Hyperlocal Fish Delivery Marketplace</b></p>
+      <p>Direct-to-consumer ordering, inventory, and hyperlocal delivery logistics platform.</p>
+      <img src="https://img.shields.io/badge/Status-Product_Build-238636?style=flat-square" />
+    </td>
+  </tr>
 </table>
-
-<br>
-
----
-
-## 📊 GitHub
-
-<p align="center">
-
-<img
-src="https://github-stats-extended.vercel.app/api?username=Tatz21&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true"
-width="49%"
-/>
-
-<img
-src="https://github-stats-extended.vercel.app/api/top-langs/?username=Tatz21&layout=donut-vertical&theme=tokyonight&hide_border=true&langs_count=8"
-width="40%"
-/>
-
-</p>
-
-<br>
-
-<p align="center">
-
-<img
-src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Tatz21&theme=tokyonight"
-width="100%"
-/>
-
-</p>
-
-<br>
-
-<p align="center">
-
-<img
-src="https://github-readme-activity-graph.vercel.app/graph?username=Tatz21&bg_color=0D1117&color=70A5FD&line=70A5FD&point=FFFFFF&area=true&hide_border=true"
-width="100%"
-/>
-
-</p>
-
-<br>
-
----
-
-## 🎧 Currently Listening
-
-<p align="center">
-
-<a href="https://open.spotify.com/user/31bxumgnqhfyg2y4awa7eyj6ey7m">
-
-<img
-src="https://spotify-github-profile.kittinanx.com/api/view?uid=31bxumgnqhfyg2y4awa7eyj6ey7m&cover_image=true&theme=spotify-embed&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&mode=dark&bar_color=53b14f&bar_color_cover=false"
-width="500"
-alt="Currently playing on Spotify"
-/>
-
-</a>
-
-</p>
-
-<br>
-
----
-
-## ❤️ Things I Love
-
-<table align="center">
-<tr>
-
-<td align="center" width="50%">
-
-<h1>📱</h1>
-
-<h2>APP DEVELOPMENT</h2>
-
-<p>
-My favourite part of technology.
-</p>
-
-<p>
-Turning an idea into something<br>
-people can actually use.
-</p>
-
-</td>
-
-<td align="center" width="50%">
-
-<h1>🐺</h1>
-
-<h2>HUSKIES</h2>
-
-<p>
-My favourite distraction.
-</p>
-
-<p>
-Fluffy. Chaotic. Perfect.
-</p>
-
-</td>
-
-</tr>
-</table>
-
-<br>
-
----
-
-## 🏢 My Companies
-
-<p align="center">
-  <sub>CREATIVE BUSINESSES I'M BUILDING</sub>
-</p>
-
-<br>
-
-<table align="center">
-<tr>
-
-<td align="center" width="50%">
-
-<h1>✦</h1>
-
-<h2>LUMINA STUDIO</h2>
-
-<p>
-<b>Creative Production House</b>
-</p>
-
-<p>
-Wedding Photography<br>
-Cinematography<br>
-Commercial & Brand Content
-</p>
-
-<a href="https://www.luminastudio.in">
-  <b>luminastudio.in ↗</b>
-</a>
-
-</td>
-
-<td align="center" width="50%">
-
-<h1>✦</h1>
-
-<h2>THE TIMELINERS</h2>
-
-<p>
-<b>Video & Post Production</b>
-</p>
-
-<p>
-Wedding Films<br>
-Reels & Commercials<br>
-VFX · 2D · 3D
-</p>
-
-<a href="https://www.thetimelinerskolkata.com">
-  <b>thetimelinerskolkata.com ↗</b>
-</a>
-
-</td>
-
-</tr>
-</table>
-
-<br>
-
----
-
-## 🌐 Find Me
-
-<p align="center">
-
-<a href="https://github.com/Tatz21">
-  <img src="https://skillicons.dev/icons?i=github" width="48" />
-</a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://www.instagram.com/shady.dmg">
-  <img src="https://skillicons.dev/icons?i=instagram" width="48" />
-</a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/debdip-m-6b9837129">
-  <img src="https://skillicons.dev/icons?i=linkedin" width="48" />
-</a>
-&nbsp;&nbsp;&nbsp;
-<a href="https://www.facebook.com/share/19efMeydw9/">
-  <img src="https://skillicons.dev/icons?i=facebook" width="48" />
-</a>
-
-</p>
-
-<br>
 
 <p align="center">
   <a href="https://github.com/Tatz21?tab=repositories">
-    <img src="https://img.shields.io/badge/EXPLORE%20MY%20PROJECTS-000000?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/View_All_Repositories_%E2%86%92-161B22?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
 <br>
 
----
+### 🏢 Ventures & Creative Studios
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>✦ Lumina Studio</h3>
+      <p><b>Creative Production House</b><br>
+      <sub>Wedding Photography · Cinematography · Commercial & Brand Content</sub></p>
+      <a href="https://www.luminastudio.in">
+        <img src="https://img.shields.io/badge/Visit-luminastudio.in-161B22?style=flat-square" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>✦ The Timeliners</h3>
+      <p><b>Video & Post-Production Agency</b><br>
+      <sub>Wedding Films · Commercials · VFX · 2D/3D Motion</sub></p>
+      <a href="https://www.thetimelinerskolkata.com">
+        <img src="https://img.shields.io/badge/Visit-thetimelinerskolkata.com-161B22?style=flat-square" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+### 📊 GitHub Activity
 
 <p align="center">
-
-<img
-src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=1000&color=70A5FD&center=true&vCenter=true&width=700&lines=Think+%E2%86%92+Build+%E2%86%92+Ship;Full-Stack+%2B+Flutter+%2B+AI;Always+building+something."
-/>
-
+  <img src="https://github-stats-extended.vercel.app/api?username=Tatz21&show_icons=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&border_color=30363d&count_private=true&include_all_commits=true" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Tatz21&layout=compact&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&border_color=30363d&langs_count=8" height="165" />
 </p>
 
 <br>
 
-<p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,100:0072ff&height=130&section=footer"
-    width="100%"
-  />
-</p>
+### ⚡ Off the Clock
 
+<table>
+  <tr>
+    <td width="50%" valign="middle">
+      <h4>🐺 Huskies & App Crafting</h4>
+      <p><sub>When I'm not shipping production builds or editing films, I'm hanging out with huskies or prototyping new app ideas.</sub></p>
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <a href="https://open.spotify.com/user/31bxumgnqhfyg2y4awa7eyj6ey7m">
+        <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31bxumgnqhfyg2y4awa7eyj6ey7m&cover_image=true&theme=novatorem&show_offline=false&background_color=0d1117&interchange=false&bar_color=58a6ff&bar_color_cover=false" width="100%" alt="Spotify Now Playing" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+<!-- FOOTER -->
 <p align="center">
-  <b>Build. Ship. Repeat. 🚀</b>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=100&section=footer" width="100%" />
 </p>
